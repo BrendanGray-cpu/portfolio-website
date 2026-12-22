@@ -84,6 +84,9 @@ function drawSupplier(k, t) {
     [122, -2.6, 7], [122, -1.3, 9], [122, 0.25, 8], [122, 1.6, 10], [122, 3.0, 7],
   ].map(([r, a, s], i) => { const ang = a + spin * (r > 100 ? 1 : -0.6); return { x: cx + Math.cos(ang) * r, y: cy + Math.sin(ang) * r * 0.82, s, i }; });
   nodes.forEach(n => k.detail(cx, cy, n.x, n.y));
+  // the accent spoke is drawn here, under the pulses, nodes and building, so the blue line runs behind them
+  const a = { x: cx + Math.cos(0.55 + spin * 0.4) * 140, y: cy + Math.sin(0.55 + spin * 0.4) * 96 };
+  k.detail(cx, cy, a.x, a.y, { color: k.acc, alpha: .8 });
   nodes.forEach(n => { const p = out(seg(t, T.pulse + n.i * T.pulseStagger, T.pulseDur)); if (p > 0 && p < 1) k.circle(lerp(cx, n.x, p), lerp(cy, n.y, p), 2.4, { fill: 'accent', stroke: false }); });
   nodes.forEach(n => k.circle(n.x, n.y, n.s, { fill: 'paper' }));
   // buyer org: building in the middle
@@ -91,8 +94,6 @@ function drawSupplier(k, t) {
   for (let r = 0; r < 2; r++) for (let q = 0; q < 3; q++) k.rect(cx - 13 + q * 9, cy - 12 + r * 10, 5, 6, 1, { w: .8 });
   k.rect(cx - 4, cy + 8, 8, 14, 1, { w: .8 });
   // the accent supplier and its task card
-  const a = { x: cx + Math.cos(0.55 + spin * 0.4) * 140, y: cy + Math.sin(0.55 + spin * 0.4) * 96 };
-  k.detail(cx, cy, a.x, a.y, { color: k.acc, alpha: .8 });
   k.circle(a.x, a.y, 16, { fill: 'accent', color: k.acc });
   const bx = a.x - 112, by = a.y + 22;
   k.plate(bx, by, 96, 50, 6); k.rect(bx, by, 96, 50, 6, { fill: 'paper' });

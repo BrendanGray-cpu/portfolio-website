@@ -57,8 +57,8 @@
   <article class="cs-body">
     <section class="cs-section" id="problem">
       <h2 class="label">Problem</h2>
-      <div class="text" data-reveal><p>Buying HR software usually means a sales call, because pricing is gated behind a quote from sales. Our PM’s research found a real share of prospects who wouldn’t talk to sales at all, and more who were reluctant.</p>
-<p>Each one was a company that might have bought BambooHR and didn’t. We scoped the first version to U.S. companies under 25 employees buying the simplest packages.</p></div>
+      <div class="text" data-reveal><p>Buying HR software usually means a sales call, because pricing comes only as a quote. Our PM’s research found a real share of prospects who wouldn’t talk to sales at all, and more who were reluctant.</p>
+<p>Those were companies that might have bought BambooHR. We scoped the first version to U.S. companies under 25 employees buying the simplest packages.</p></div>
     </section>
     <section class="cs-section" id="constraints">
       <h2 class="label">Constraints</h2>
@@ -67,7 +67,7 @@
     </section>
     <section class="cs-section" id="decision">
       <h2 class="label">Decision</h2>
-      <div class="text" data-reveal><p>The company was pushing AI chat, so I built and tested a version where buyers assemble their order by talking to a chat. It tested poorly.</p>
+      <div class="text" data-reveal><p>The company was pushing AI chat, so I built and tested a version where buyers assemble their order by talking to a chat, and it tested poorly. Buyers kept moving their eyes back and forth between the order form and the chat.</p>
 <figure class="clip wide" data-reveal><div class="clip-frame"><video src="/assets/video/checkout-chat.mp4" poster="/assets/video/checkout-chat.jpg" muted loop playsinline preload="metadata" aria-label="The chat version: the order builds on the left as the buyer answers on the right"></video></div><figcaption>The chat version: the order builds on the left as the buyer answers on the right</figcaption></figure>
 <p>Checkout is one of the most familiar patterns on the web, and changing it adds risk at the moment someone decides to spend money. I recommended a traditional stepped checkout with clear sections and familiar fields.</p></div>
     </section>
@@ -77,7 +77,7 @@
     </section>
     <section class="cs-section" id="reflection">
       <h2 class="label">Reflection</h2>
-      <div class="text" data-reveal><p>In testing, buyers sorted themselves by how much risk they felt more than by company size, which matched what the HRIS study found. Some wanted to buy on their own, and many wanted reassurance. I learned to keep testing the premise even after the direction feels set.</p></div>
+      <div class="text" data-reveal><p>In testing, buyers sorted themselves by how much risk they felt, which matched what the HRIS study found. Some wanted to buy on their own, and many wanted reassurance. The company’s AI push made chat feel like the direction before I’d tested it, so next time I’d test that premise first.</p></div>
     </section>
   </article>
   <section class="cs-end" data-reveal><p>You can still try the prototype I built and tested, and read through the flows, states and edge cases I mapped.</p><a class="btn" href="https://trial-checkout-real.vercel.app/" target="_blank" rel="noopener">Explore the prototype and process <svg class="ico" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></a></section>
