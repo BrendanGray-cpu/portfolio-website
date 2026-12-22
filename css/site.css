@@ -47,7 +47,7 @@ a:hover { color: var(--accent); }
 ::selection { background: var(--accent); color: #fff; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--r-sm); }
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 650; letter-spacing: -0.03em; line-height: 0.95; margin: 0; text-wrap: balance; }
-p { margin: 0; text-wrap: pretty; }
+p, figcaption { margin: 0; text-wrap: pretty; }
 .num { font-variant-numeric: tabular-nums; }
 .muted { color: var(--muted); }
 .ico { width: .72em; height: .72em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.02em; transition: transform .35s var(--ease-out); }
